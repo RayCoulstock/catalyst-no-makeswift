@@ -132,7 +132,7 @@ export default async function RootLayout({ params, children }: Props) {
           strategy="afterInteractive"
         />
       </head>
-      <body className="flex min-h-screen flex-col">
+      <body className="flex min-h-screen flex-col bg-background/50 text-foreground antialiased">
         <NextIntlClientProvider>
           <ConsentManagerProvider>
             <NuqsAdapter>
